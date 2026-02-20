@@ -1,37 +1,40 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter, Cairo } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { LanguageProvider } from "@/contexts/LanguageContext";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const cairo = Cairo({
+  variable: "--font-cairo",
+  subsets: ["arabic", "latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
+  title: "SuperTrend Recovery - Advanced Trading Indicator | InfinityAlgo Academy",
+  description: "Professional SuperTrend Recovery indicator with dynamic recovery mechanism for TradingView. Reduce false signals and improve your trading outcomes.",
+  keywords: ["SuperTrend", "Trading Indicator", "TradingView", "PineScript", "Technical Analysis", "Trend Following", "InfinityAlgo Academy"],
+  authors: [{ name: "InfinityAlgo Academy" }],
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/favicon.ico",
   },
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "SuperTrend Recovery - Advanced Trading Indicator",
+    description: "Professional trading indicator with dynamic recovery mechanism",
+    url: "https://github.com/rayanreo04-ui/SuperTrend-Recovery-byrayan",
+    siteName: "InfinityAlgo Academy",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
+    title: "SuperTrend Recovery - Advanced Trading Indicator",
+    description: "Professional trading indicator with dynamic recovery mechanism",
   },
 };
 
@@ -43,9 +46,11 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
+        className={`${inter.variable} ${cairo.variable} antialiased bg-white text-slate-900 font-sans`}
       >
-        {children}
+        <LanguageProvider>
+          {children}
+        </LanguageProvider>
         <Toaster />
       </body>
     </html>

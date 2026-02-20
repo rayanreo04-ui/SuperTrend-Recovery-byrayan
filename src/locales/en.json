@@ -1,0 +1,406 @@
+{
+  "nav": {
+    "home": "Home",
+    "docs": "Documentation",
+    "checkout": "Get It Now",
+    "faq": "FAQ",
+    "pricing": "Pricing"
+  },
+  "hero": {
+    "badge": "Professional Trading Tool",
+    "title": "SuperTrend Recovery",
+    "subtitle": "Advanced Indicator",
+    "description": "The SuperTrend Recovery indicator provides a modified version of the classic SuperTrend algorithm that incorporates a dynamic \"recovery\" mechanism designed to adjust the trailing stop when price action moves significantly against the current trend.",
+    "cta": "Get Instant Access",
+    "cta_secondary": "View Documentation",
+    "github": "View on GitHub"
+  },
+  "features": {
+    "title": "Powerful Features",
+    "subtitle": "Everything you need for professional trading",
+    "items": {
+      "dynamic_recovery": {
+        "title": "Dynamic Recovery Mechanism",
+        "description": "Automatically adjusts trailing stops when price moves against the trend, giving your trades room to breathe while maintaining protection."
+      },
+      "multi_timeframe": {
+        "title": "Multi-Timeframe Support",
+        "description": "Works seamlessly across all timeframes from 1-minute charts to monthly charts, adapting to your trading style."
+      },
+      "visual_signals": {
+        "title": "Clear Visual Signals",
+        "description": "Easy-to-read buy and sell signals with color-coded trend indicators that make decision-making effortless."
+      },
+      "customizable": {
+        "title": "Fully Customizable",
+        "description": "Adjust sensitivity, recovery parameters, and visual preferences to match your trading strategy perfectly."
+      },
+      "alerts": {
+        "title": "Smart Alerts",
+        "description": "Built-in alert conditions for trend changes and recovery activations, so you never miss an opportunity."
+      },
+      "backtested": {
+        "title": "Thoroughly Backtested",
+        "description": "Rigorously tested across multiple markets and conditions to ensure reliability and consistent performance."
+      }
+    }
+  },
+  "whyChoose": {
+    "title": "Why Choose SuperTrend Recovery?",
+    "subtitle": "Built by traders, for traders",
+    "items": {
+      "proven": {
+        "title": "Proven Methodology",
+        "description": "Based on the time-tested SuperTrend algorithm with innovative recovery enhancements for modern markets."
+      },
+      "support": {
+        "title": "Dedicated Support",
+        "description": "Access to our community and support team to help you get the most out of the indicator."
+      },
+      "updates": {
+        "title": "Free Updates",
+        "description": "All future improvements and features included at no additional cost."
+      },
+      "easy_setup": {
+        "title": "Easy Setup",
+        "description": "Install in minutes with our step-by-step guide. No complicated configuration required."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Traders Say",
+    "subtitle": "Join thousands of satisfied traders",
+    "items": [
+      {
+        "name": "Michael Chen",
+        "role": "Forex Trader",
+        "content": "The recovery mechanism is a game-changer. It kept me in profitable trades that I would have exited too early with regular SuperTrend."
+      },
+      {
+        "name": "Sarah Williams",
+        "role": "Crypto Investor",
+        "content": "Finally an indicator that adapts to market volatility. The signals are clear and the support team is incredibly helpful."
+      },
+      {
+        "name": "Ahmed Hassan",
+        "role": "Day Trader",
+        "content": "I've tried dozens of indicators, but SuperTrend Recovery stands out. The dynamic adjustment feature alone is worth every penny."
+      }
+    ]
+  },
+  "docs": {
+    "title": "Documentation",
+    "subtitle": "Everything you need to master SuperTrend Recovery",
+    "toc": "Table of Contents",
+    "sections": {
+      "what_is": {
+        "title": "What is SuperTrend Recovery?",
+        "content": "SuperTrend Recovery is an advanced trading indicator that builds upon the classic SuperTrend algorithm. While the traditional SuperTrend uses a fixed ATR (Average True Range) multiplier to set trailing stops, our Recovery version introduces a dynamic mechanism that adapts to market conditions.\n\nWhen price moves significantly against the current trend, instead of immediately signaling an exit, the indicator calculates a 'recovery zone' where the trend might resume. This gives trades more room to develop while still protecting against major reversals.\n\nThe indicator is particularly effective in:\n- Trend-following strategies\n- Swing trading\n- Position trading\n- Markets with normal to high volatility"
+      },
+      "how_it_works": {
+        "title": "How It Works",
+        "content": "The SuperTrend Recovery indicator operates on a sophisticated three-stage process:\n\n**Stage 1: Trend Detection**\nThe indicator identifies the current trend direction using price action relative to the SuperTrend line. When price closes above the SuperTrend line, it signals a bullish trend. When price closes below, it signals a bearish trend.\n\n**Stage 2: Recovery Calculation**\nWhen price moves against the trend by a specified threshold, the recovery mechanism activates. Instead of flipping the trend immediately, the indicator:\n1. Calculates the magnitude of the adverse move\n2. Determines if the move is within 'recoverable' parameters\n3. Adjusts the trailing stop to give the trade room to recover\n\n**Stage 3: Trend Confirmation or Reversal**\nIf price recovers and continues in the original trend direction, the trailing stop tightens again. If price continues against the trend beyond the recovery threshold, a trend reversal is confirmed and signaled.\n\nThis approach reduces false signals and whipsaws that plague traditional trend-following indicators."
+      },
+      "settings": {
+        "title": "Settings & Parameters",
+        "parameters": [
+          {
+            "name": "ATR Period",
+            "default": "10",
+            "description": "The period used for calculating the Average True Range. Lower values make the indicator more sensitive to recent volatility."
+          },
+          {
+            "name": "ATR Multiplier",
+            "default": "3.0",
+            "description": "The multiplier applied to ATR for calculating the SuperTrend distance. Higher values result in wider stops and fewer signals."
+          },
+          {
+            "name": "Recovery Threshold",
+            "default": "1.5",
+            "description": "The ATR multiplier that triggers the recovery mechanism. When price moves against the trend by this amount, recovery mode activates."
+          },
+          {
+            "name": "Max Recovery Bars",
+            "default": "5",
+            "description": "Maximum number of bars the indicator will wait for a recovery before signaling a trend change."
+          },
+          {
+            "name": "Recovery Adjustment Factor",
+            "default": "0.5",
+            "description": "How much to relax the trailing stop during recovery mode. A value of 0.5 means the stop moves half as fast during recovery."
+          },
+          {
+            "name": "Show Signals",
+            "default": "true",
+            "description": "Toggle to show or hide buy/sell signal markers on the chart."
+          },
+          {
+            "name": "Trend Colors",
+            "default": "Green/Red",
+            "description": "Customize the colors for bullish and bearish trends to match your chart preferences."
+          }
+        ]
+      },
+      "strategies": {
+        "title": "Trading Strategies",
+        "strategies": [
+          {
+            "name": "Trend Following",
+            "description": "Use the indicator's main signals to enter trades in the direction of the trend. Enter on buy signals (green) and exit on sell signals (red), or vice versa for short positions.",
+            "tips": "Best used on 4H or Daily timeframes for reliable trends."
+          },
+          {
+            "name": "Recovery Zone Entries",
+            "description": "When the indicator enters recovery mode, it often presents a high-probability entry point. Watch for price to bounce from the adjusted trailing stop.",
+            "tips": "Combine with volume analysis for confirmation."
+          },
+          {
+            "name": "Multi-Timeframe Analysis",
+            "description": "Use a higher timeframe SuperTrend for trend direction and a lower timeframe for entry timing. This filters out counter-trend trades.",
+            "tips": "Popular combination: Daily for trend, 4H for entries."
+          },
+          {
+            "name": "Risk Management",
+            "description": "Place stop-loss orders just beyond the SuperTrend line. The indicator's dynamic nature means your risk adjusts automatically with volatility.",
+            "tips": "Never risk more than 1-2% of your account on a single trade."
+          }
+        ]
+      },
+      "examples": {
+        "title": "Practical Examples",
+        "examples": [
+          {
+            "title": "Example 1: Bullish Trend with Recovery",
+            "description": "Price is in a strong uptrend with SuperTrend showing green. Suddenly, price drops 2 ATRs against the trend. Instead of flipping to red, the indicator enters recovery mode. Over the next 3 bars, price recovers and makes a new high. The trend continues, and you stayed in a profitable trade that would have been exited with a standard SuperTrend."
+          },
+          {
+            "title": "Example 2: Bearish Trend Reversal",
+            "description": "Price is trending down with SuperTrend showing red. A sharp rally pushes price above the trailing stop. The recovery mechanism activates, but price continues higher over the next 5 bars. The indicator confirms a trend reversal and flips to green, giving you a timely signal to exit shorts and consider longs."
+          },
+          {
+            "title": "Example 3: Avoiding Whipsaws",
+            "description": "In a choppy market, price repeatedly touches the SuperTrend line. Without recovery mode, you'd get multiple false signals. With SuperTrend Recovery, these small moves are absorbed in the recovery zone, preventing whipsaw trades and saving you from unnecessary losses."
+          }
+        ]
+      },
+      "faq": {
+        "title": "Detailed FAQ",
+        "items": [
+          {
+            "question": "Is SuperTrend Recovery suitable for beginners?",
+            "answer": "Yes! While the algorithm is sophisticated, the signals are straightforward. Green means bullish, red means bearish. We provide comprehensive documentation and support to help you get started."
+          },
+          {
+            "question": "Which markets does it work on?",
+            "answer": "SuperTrend Recovery works on any market with sufficient liquidity and volatility: Forex, Stocks, Crypto, Commodities, and Indices. It's particularly effective on markets that trend well."
+          },
+          {
+            "question": "What timeframes are recommended?",
+            "answer": "The indicator works on all timeframes. For best results, we recommend 1H and above for Forex, 4H and Daily for Crypto, and Daily for Stocks. Lower timeframes may produce more noise."
+          },
+          {
+            "question": "How is this different from regular SuperTrend?",
+            "answer": "Regular SuperTrend immediately flips when price crosses the trailing stop. SuperTrend Recovery adds a 'buffer zone' that reduces false signals and allows trades room to recover from minor adverse moves."
+          },
+          {
+            "question": "Can I use this for automated trading?",
+            "answer": "The indicator provides clear signal outputs that can be used in automated strategies. However, we recommend manual oversight and proper risk management for all trading activities."
+          },
+          {
+            "question": "Do you offer refunds?",
+            "answer": "Due to the digital nature of the product, we don't offer refunds. However, we provide extensive documentation and support to ensure you can use the indicator effectively."
+          }
+        ]
+      }
+    }
+  },
+  "checkout": {
+    "title": "Get SuperTrend Recovery",
+    "subtitle": "Start trading smarter today",
+    "product": {
+      "name": "SuperTrend Recovery Indicator",
+      "description": "Full access to the indicator with all features, updates, and support",
+      "includes": [
+        "SuperTrend Recovery Indicator",
+        "Detailed Documentation",
+        "Setup Guide",
+        "Lifetime Updates",
+        "Email Support"
+      ]
+    },
+    "order_bump": {
+      "badge": "SPECIAL OFFER - 75% OFF",
+      "title": "Add InfinityRSI Divergence V6.2",
+      "description": "Enhance your trading with our premium RSI Divergence indicator. Detect hidden and regular divergences automatically.",
+      "original_price": "$50.00",
+      "sale_price": "$12.50",
+      "savings": "Save $37.50",
+      "checkbox": "Yes! Add InfinityRSI Divergence for just $12.50 (75% off)"
+    },
+    "urgency": {
+      "title": "Limited Time Offer",
+      "description": "This special pricing ends soon. Don't miss out!"
+    },
+    "security": {
+      "title": "Secure Checkout",
+      "description": "Your payment information is encrypted and secure",
+      "features": [
+        "SSL Encrypted",
+        "Secure Payment",
+        "Instant Delivery"
+      ]
+    },
+    "cta": "Complete Purchase",
+    "payment_methods": "We accept all major credit cards and PayPal"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know",
+    "categories": {
+      "general": "General Questions",
+      "technical": "Technical Questions",
+      "purchase": "Purchase & Support"
+    },
+    "items": [
+      {
+        "category": "general",
+        "question": "What is SuperTrend Recovery?",
+        "answer": "SuperTrend Recovery is an advanced trading indicator that modifies the classic SuperTrend algorithm with a dynamic recovery mechanism. It adjusts trailing stops when price moves against the trend, reducing false signals and improving trade outcomes."
+      },
+      {
+        "category": "general",
+        "question": "Who is this indicator for?",
+        "answer": "This indicator is designed for traders of all experience levels who want to improve their trend-following strategies. Whether you're a day trader, swing trader, or position trader, SuperTrend Recovery can enhance your decision-making process."
+      },
+      {
+        "category": "general",
+        "question": "What platforms are supported?",
+        "answer": "SuperTrend Recovery is built for TradingView using PineScript. It can also be adapted for other platforms that support custom indicators. Check our documentation for platform-specific guides."
+      },
+      {
+        "category": "technical",
+        "question": "How does the recovery mechanism work?",
+        "answer": "When price moves against the current trend by a specified threshold, the indicator enters 'recovery mode' instead of immediately signaling a trend change. It waits for a configurable number of bars to see if the trend resumes, reducing whipsaws and false signals."
+      },
+      {
+        "category": "technical",
+        "question": "Can I customize the settings?",
+        "answer": "Absolutely! You can adjust ATR period, multiplier, recovery threshold, recovery bars, and visual settings. We provide recommended starting points in the documentation for different trading styles."
+      },
+      {
+        "category": "technical",
+        "question": "Does it work on all timeframes?",
+        "answer": "Yes, SuperTrend Recovery works on all timeframes from 1-minute to monthly. However, for best results, we recommend using higher timeframes (1H and above) as they tend to have less noise and more reliable trends."
+      },
+      {
+        "category": "purchase",
+        "question": "What do I get with my purchase?",
+        "answer": "You receive full access to the SuperTrend Recovery indicator, comprehensive documentation, setup guides, lifetime updates, and email support. Everything you need to start using the indicator effectively."
+      },
+      {
+        "category": "purchase",
+        "question": "How do I receive the indicator?",
+        "answer": "After purchase, you'll receive instant access to the indicator and all documentation. You can access everything through our member area or via email delivery."
+      },
+      {
+        "category": "purchase",
+        "question": "Is there a money-back guarantee?",
+        "answer": "Due to the digital nature of the product, we don't offer refunds. However, we provide extensive documentation, setup guides, and responsive support to ensure you can use the indicator successfully."
+      },
+      {
+        "category": "purchase",
+        "question": "How do I get support?",
+        "answer": "We offer email support for all customers. Premium support options are also available for more personalized assistance with setup and strategy development."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that works for you",
+    "plans": [
+      {
+        "name": "Basic",
+        "price": "Free",
+        "description": "Try our free indicator",
+        "features": [
+          "HonoAlgo TradingView PineScript",
+          "Basic Documentation",
+          "Community Support"
+        ],
+        "cta": "Get Free",
+        "popular": false,
+        "link": "https://infinityalgoacademy.net/item/honoalgo-tradingview-pinescript-free-download/"
+      },
+      {
+        "name": "SuperTrend Recovery",
+        "price": "$29",
+        "period": "one-time",
+        "description": "Professional trend trading",
+        "features": [
+          "SuperTrend Recovery Indicator",
+          "Full Documentation",
+          "Lifetime Updates",
+          "Email Support",
+          "Setup Guide"
+        ],
+        "cta": "Get Started",
+        "popular": true,
+        "link": "https://infinityalgoacademy.net/checkout/?fct_cart_hash=9b96cc6397bc86b43dce91f64ff5f74a"
+      },
+      {
+        "name": "Premium Bundle",
+        "price": "$41.50",
+        "period": "one-time",
+        "description": "Best value - Save 75%",
+        "features": [
+          "SuperTrend Recovery Indicator",
+          "InfinityRSI Divergence V6.2",
+          "Full Documentation",
+          "Lifetime Updates",
+          "Priority Support",
+          "Strategy Guides"
+        ],
+        "cta": "Get Bundle",
+        "popular": false,
+        "link": "https://infinityalgoacademy.net/checkout/?fct_cart_hash=08fbcfde8f713bcad6034350ec5dd865"
+      }
+    ],
+    "guarantee": {
+      "title": "Our Promise",
+      "description": "High-quality indicators backed by dedicated support and continuous updates"
+    }
+  },
+  "footer": {
+    "brand": "InfinityAlgo Academy",
+    "description": "Professional trading tools and education for serious traders",
+    "links": {
+      "product": "Product",
+      "resources": "Resources",
+      "company": "Company"
+    },
+    "items": {
+      "documentation": "Documentation",
+      "faq": "FAQ",
+      "pricing": "Pricing",
+      "blog": "Blog",
+      "tutorials": "Tutorials",
+      "about": "About Us",
+      "contact": "Contact",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Get the latest trading tips and updates",
+      "placeholder": "Enter your email",
+      "cta": "Subscribe"
+    },
+    "copyright": "© 2024 InfinityAlgo Academy. All rights reserved.",
+    "payment_methods": "Secure Payment Methods"
+  },
+  "cta_section": {
+    "title": "Ready to Transform Your Trading?",
+    "description": "Join thousands of traders who trust SuperTrend Recovery",
+    "button": "Get Started Now"
+  }
+}
